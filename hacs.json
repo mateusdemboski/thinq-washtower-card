@@ -1,0 +1,6 @@
+{
+  "name": "ThinQ WashTower Card",
+  "filename": "thinq-washtower-card.js",
+  "homeassistant": "2026.6.0",
+  "render_readme": true
+}

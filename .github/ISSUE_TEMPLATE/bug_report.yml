@@ -1,0 +1,38 @@
+name: Bug report
+description: Something in the card doesn't work as expected
+labels: [bug]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened, and what did you expect?
+      description: Screenshots help.
+    validations:
+      required: true
+  - type: input
+    id: card
+    attributes:
+      label: Card version
+      description: Printed in the browser console when the dashboard loads.
+    validations:
+      required: true
+  - type: input
+    id: ha
+    attributes:
+      label: Home Assistant version
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Appliance model
+  - type: textarea
+    id: config
+    attributes:
+      label: Card configuration
+      render: yaml
+  - type: textarea
+    id: states
+    attributes:
+      label: Entity states
+      description: From Developer tools > States, for the machine with the problem.

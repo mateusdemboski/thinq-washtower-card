@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ThinQ WashTower Card demo</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 24px;
+        background: #d8d3ca;
+        font:
+          16px/1.5 system-ui,
+          sans-serif;
+      }
+      form {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-bottom: 24px;
+      }
+      select {
+        font: inherit;
+        padding: 8px;
+      }
+      main {
+        display: grid;
+        grid-template-columns: minmax(0, 480px) minmax(0, 300px);
+        gap: 24px;
+        align-items: start;
+      }
+    </style>
+  </head>
+  <body>
+    <form>
+      <select id="scenario" aria-label="Scenario"></select>
+      <select id="appearance" aria-label="Appearance">
+        <option>dark</option>
+        <option>theme</option>
+      </select>
+      <select id="language" aria-label="Language">
+        <option>en</option>
+        <option>pt-BR</option>
+      </select>
+    </form>
+    <main>
+      <thinq-washtower-card></thinq-washtower-card>
+      <thinq-washtower-card></thinq-washtower-card>
+    </main>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>
